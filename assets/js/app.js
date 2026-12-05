@@ -26,7 +26,7 @@
     siren: "132 801 283",
     siret: "132 801 283 00012",
     vat: "TVA non applicable, art. 293 B du CGI",
-    email: "bonjour@sillage-cafe.fr",
+    email: "bonjour@sillage-cafe.com",
     phone: "07 87 54 28 21",
     host: "GitHub, Inc. (service GitHub Pages), 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis · Téléphone : +1 877 448 4820 · github.com",
     mediator: "[médiateur à compléter : nom, adresse et site internet].",
