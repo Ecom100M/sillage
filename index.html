@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sillage — Café de spécialité</title>
+<meta name="description" content="Sillage, maison de torréfaction : cafés de spécialité de toutes origines, grands crus, assemblages, décaféinés, capsules compostables et accessoires de préparation.">
+<meta name="theme-color" content="#F6F3EE">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500&display=swap">
+<link rel="stylesheet" href="assets/css/style.css?v=14">
+</head>
+<body>
+<button class="skip" type="button" data-action="skip">Aller au contenu</button>
+<div class="announce" id="announce"></div>
+<header class="header" id="header"></header>
+
+<main id="main" tabindex="-1"></main>
+
+<footer class="footer" id="footer"></footer>
+
+<div class="scrim" id="scrim" aria-hidden="true"></div>
+
+<aside class="drawer drawer--right" id="cart-drawer" role="dialog" aria-modal="true" aria-labelledby="cart-title" aria-hidden="true"></aside>
+<aside class="drawer drawer--left" id="menu-drawer" role="dialog" aria-modal="true" aria-label="Menu" aria-hidden="true"></aside>
+
+<div class="search-panel" id="search-panel" role="dialog" aria-modal="true" aria-label="Recherche" aria-hidden="true">
+  <div class="wrap">
+    <form class="search-field" data-form="search" role="search">
+      <label class="sr-only" for="search-input">Rechercher un café ou un accessoire</label>
+      <input id="search-input" type="search" placeholder="Un pays, un arôme, un accessoire…" autocomplete="off" enterkeyhint="search">
+      <button class="icon-btn" type="button" data-action="close" aria-label="Fermer la recherche"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+    </form>
+    <div class="search-results" id="search-results"></div>
+  </div>
+</div>
+
+<div class="toast-zone" id="toasts" aria-live="polite"></div>
+
+<noscript><p style="padding:2rem;text-align:center">Ce site nécessite JavaScript pour afficher le catalogue.</p></noscript>
+<script src="assets/js/data.js?v=14"></script>
+<script src="assets/js/visuals.js?v=14"></script>
+<script src="assets/js/app.js?v=14"></script>
+</body>
+</html>
