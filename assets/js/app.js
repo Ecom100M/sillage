@@ -21,13 +21,13 @@
     brand: "Sillage",
     owner: "Quentin Amaro, entrepreneur individuel (EI)",
     ownerShort: "Quentin Amaro EI",
-    address: "113 cours Gambetta, 69003 Lyon, France",
+    address: "16 rue Sœur Bouvier, 69005 Lyon, France",
     rcs: "RCS [ville et numéro à compléter]",
     siren: "[à compléter]",
     siret: "[à compléter]",
     vat: "TVA non applicable, art. 293 B du CGI",
     email: "bonjour@sillage-cafe.com",
-    phone: "07 87 54 28 21",
+    phone: "06 21 43 99 13", phoneIntl: "+33621439913",
     host: "GitHub, Inc. (service GitHub Pages), 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis · Téléphone : +1 877 448 4820 · github.com",
     mediator: "[médiateur à compléter : nom, adresse et site internet].",
     updated: "8 décembre 2026"
@@ -476,7 +476,7 @@
         <div class="footer-brand"><a class="logo" href="#accueil" aria-label="Sillage, accueil">${V.logoMark("mark")}<span class="logo-text">SILLAGE<small>TORRÉFACTEUR</small></span></a><p>Cafés de spécialité de toutes origines, torréfiés à Lyon en petits lots, et les objets de leur rituel.</p></div>
         <div><h4>La carte</h4><ul>${COFFEE_CATS.filter((c) => c.id !== "formats").map((c) => `<li><a href="#categorie-${c.id}">${esc(c.name)}</a></li>`).join("")}<li><a href="#categorie-coffrets">Coffrets</a></li><li><a href="#categorie-accessoires">Accessoires</a></li></ul></div>
         <div><h4>Informations</h4><ul><li><a href="#maison">Notre démarche</a></li><li><a href="#boutique">Tout le catalogue</a></li><li><a href="#mentions">Mentions légales</a></li><li><a href="#cgv">Conditions générales de vente</a></li><li><a href="#confidentialite">Confidentialité et cookies</a></li></ul></div>
-        <div><h4>Service client</h4><ul><li><a href="#livraison">Livraison</a></li><li><a href="#retours">Retours et échanges</a></li><li><a href="#retractation">Formulaire de rétractation</a></li><li><a href="#faq">Questions fréquentes</a></li><li><a href="#contact">Contact</a></li><li><a href="mailto:${LEGAL.email}">${LEGAL.email}</a></li><li><a href="tel:+33787542821">${LEGAL.phone}</a></li></ul></div>
+        <div><h4>Service client</h4><ul><li><a href="#livraison">Livraison</a></li><li><a href="#retours">Retours et échanges</a></li><li><a href="#retractation">Formulaire de rétractation</a></li><li><a href="#faq">Questions fréquentes</a></li><li><a href="#contact">Contact</a></li><li><a href="mailto:${LEGAL.email}">${LEGAL.email}</a></li><li><a href="tel:${LEGAL.phoneIntl}">${LEGAL.phone}</a></li></ul></div>
       </div>
       <div class="footer-bottom">
         <div class="footer-legal"><span>© ${new Date().getFullYear()} Sillage, maison de torréfaction</span><span>${LEGAL.owner} · ${LEGAL.address}</span><span>SIRET ${LEGAL.siret} · ${LEGAL.rcs} · ${LEGAL.vat}</span></div>
@@ -1288,7 +1288,7 @@
             <p class="full nl-legal">Vos données servent uniquement à vous répondre. <a href="#confidentialite">En savoir plus</a></p>
             <div class="full"><button class="btn" type="submit">Envoyer le message</button></div>
           </form>
-          <div class="prose"><h2 style="margin:0;font-size:1.6rem">Service client</h2><p>Du lundi au vendredi, de 9 h à 18 h.</p><p class="mono" style="color:var(--ink)">${LEGAL.email}<br><a href="tel:+33787542821" style="color:inherit">${LEGAL.phone}</a></p><p>Pour une commande, pensez à indiquer son numéro (SL-XXXXXX).</p></div>
+          <div class="prose"><h2 style="margin:0;font-size:1.6rem">Service client</h2><p>Du lundi au vendredi, de 9 h à 18 h.</p><p class="mono" style="color:var(--ink)">${LEGAL.email}<br><a href="tel:${LEGAL.phoneIntl}" style="color:inherit">${LEGAL.phone}</a></p><p>Pour une commande, pensez à indiquer son numéro (SL-XXXXXX).</p></div>
         </div></div>`
     };
   }
@@ -1312,7 +1312,7 @@
       <div><dt>SIRET</dt><dd>${LEGAL.siret}</dd></div>
       <div><dt>TVA</dt><dd>${LEGAL.vat}</dd></div>
       <div><dt>E-mail</dt><dd><a href="mailto:${LEGAL.email}">${LEGAL.email}</a></dd></div>
-      <div><dt>Téléphone</dt><dd><a href="tel:+33787542821">${LEGAL.phone}</a></dd></div>
+      <div><dt>Téléphone</dt><dd><a href="tel:${LEGAL.phoneIntl}">${LEGAL.phone}</a></dd></div>
     </dl>`;
 
   function viewLivraison() {
