@@ -19,18 +19,18 @@
   /* Identité légale de l'éditeur (micro-entreprise). */
   const LEGAL = {
     brand: "Sillage",
-    owner: "Ayman Bennabi, entrepreneur individuel (EI)",
-    ownerShort: "Ayman Bennabi EI",
+    owner: "Quentin Amaro, entrepreneur individuel (EI)",
+    ownerShort: "Quentin Amaro EI",
     address: "113 cours Gambetta, 69003 Lyon, France",
-    rcs: "RCS Lyon 132 801 283",
-    siren: "132 801 283",
-    siret: "132 801 283 00012",
+    rcs: "RCS [ville et numéro à compléter]",
+    siren: "[à compléter]",
+    siret: "[à compléter]",
     vat: "TVA non applicable, art. 293 B du CGI",
     email: "bonjour@sillage-cafe.com",
     phone: "07 87 54 28 21",
     host: "GitHub, Inc. (service GitHub Pages), 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis · Téléphone : +1 877 448 4820 · github.com",
     mediator: "[médiateur à compléter : nom, adresse et site internet].",
-    updated: "5 décembre 2026"
+    updated: "8 décembre 2026"
   };
   const FREE_CENTS = D.FREE_SHIPPING * 100;
   const CONTINENTS = { "Afrique": "Afrique", "Amérique centrale": "Amérique centrale", "Amérique du Sud": "Amérique du Sud", "Asie & Pacifique": "Asie & Pacifique", "Caraïbes & îles": "Caraïbes & îles", "Assemblage": "Assemblages" };
@@ -1376,7 +1376,7 @@
       <h2>Éditeur du site</h2>
       <p>Le site est édité par :</p>
       ${SELLER_BLOCK()}
-      <p>Directeur de la publication : Ayman Bennabi.</p>
+      <p>Directeur de la publication : Quentin Amaro.</p>
       <h2>Hébergement</h2>
       <p>${LEGAL.host}</p>
       <h2>Propriété intellectuelle</h2>
